@@ -121,7 +121,7 @@ void runBenchmark(int n) {
     Student* student = new Student[n];
     generateStudent(student, n);
     string digits = to_string(n);
-    string target = "STU_" + string(6 - digits.size(), '0') + digits;  // Format ID as STU_000001, STU_000002, etc.
+    string target = "STU_" + string(6 - digits.size(), '0') + digits; 
 
     const int REPS = 100;
            
