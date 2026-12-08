@@ -44,8 +44,8 @@ Requirements
 Build and Run
 --------------
 
-g++ -std=c++11 main.cpp -o student_records
-./student_records
+g++ -std=c++11 mini_project.cpp -o mini_project
+./mini_project
 
 The program opens ../students.csv (relative to the directory you run it from). If it can't open the file it simply prints "Error opening file" and then exits.
 
@@ -151,7 +151,6 @@ Validation Rules
 Project Structure
 -----------------
 
-.
-├── main.cpp          # All source code
+├── mini_project.cpp          # All source code
 
 └── ../students.csv   # Data file (read only)
