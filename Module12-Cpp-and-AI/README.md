@@ -39,5 +39,5 @@ Sources
 
 
 
-Linear search time grows roughly tenfold each time the record count grows tenfold, which matches  O(n). Binary search stays near 1,000 nanoseconds throughout; the variation between runs is measurement noise rather than a trend, since the actual work only grows by about 3 comparisons per tenfold increase.
+Linear search time grows roughly tenfold each time the record count grows tenfold, which matches O(n). Binary search stays near 1,000 nanoseconds throughout; the variation between runs is measurement noise rather than a trend, since the actual work only grows by about 3 comparisons per tenfold increase.
 
