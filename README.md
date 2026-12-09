@@ -7,7 +7,7 @@ Presentation
 ------------
 
 The project showcase presentation is at
-Module11-Application-Showcase/Student_Record_Manager_Presentation.pdf 
+[Student_Record_Manager_Presentation.pdf](Module11-Application-Showcase/Student_Record_Manager_Presentation.pdf)
 
 Application
 ------------
